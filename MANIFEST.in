@@ -1,0 +1,6 @@
+include CHANGELOG.md CONTRIBUTING.md
+recursive-include docs/assets *.png *.svg
+recursive-include docs/demo *.gif *.mp4 *.json
+recursive-include examples *.py
+recursive-include scripts *.py
+recursive-include tests *.py

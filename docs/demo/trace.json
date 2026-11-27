@@ -1,0 +1,3227 @@
+{
+  "model": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
+  "revision": "f6c832e6963ddb74f62c75813a3e8c74b1af67b1",
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "dtype": "bfloat16",
+  "loops": 4,
+  "prompt": "Write a friendly field guide to ocean tides for first-time visitors to Harbor Point. Please turn the notes below into about 550 words of finished prose for a visitor center handout. Start with what someone sees from the overlook, then explain why the water moves and how to plan a walk. Use short paragraphs, everyday language, and a warm, matter-of-fact voice.\n\nBackground from the park staff\n\nHarbor Point is a small headland with a wide beach on one side and a shelf of flat rock on the other. At a low tide the rock shelf looks almost like a second beach. Thin ribbons of water run between the rocks, and shallow pools reflect the sky. From the visitor center window you can see a dark line of seaweed below the railing. At a high tide most of the shelf is underwater and waves reach the foot of the cliff. On calm mornings people sometimes think the water is stationary until they compare where it reaches on a particular rock a few minutes later. That is a good observation to build the opening around.\n\nThe question we hear most is whether the Moon actually pulls the sea up. A useful starting point is that the Moon's gravity pulls a little harder on the near side of Earth than it does at Earth's center, and a little less hard on the far side. It is the difference that matters for tides. For a first explanation it is fine to picture two broad regions of higher water on an idealized Earth. Earth's rotation carries a coast through the tidal pattern. The real oceans are moving and have awkward shapes, so the simple picture is a starting point rather than a schedule. We do not need a diagram, formulas, or a discussion of every kind of tides.\n\nThe Moon also travels around Earth while Earth turns. It takes a little more than one day for the same part of Earth to face the Moon again. Where there are two similar high tides a day, the interval from one high to the next is often about twelve hours and twenty-five minutes. Times tend to shift later from day to day, but the amount varies. Some coasts have one main high tide each day. Other coasts have two highs of distinctly different heights. The harbor itself often has two, but the exact timing and height should always come from the local table. Visitors sometimes look up a tide time for a town across the bay and are surprised that it differs from ours.\n\nThere is a solar tide too. Around the new and full Moon, the tide-making effects of the Sun and Moon reinforce each other. The range between high and low water often grows. These are called spring tides, even in autumn. Near the first and third quarter Moon the two effects partly offset each other. The range tends to be smaller, and these are neap tides. A larger range can open up more of the rock shelf at low water, and it also means the high can cover more ground. It is more useful to explain the range than to say that one phase simply causes higher tides. The relationship between the lunar phase and the largest local range can be delayed.\n\nThe shape and depth of the coast matter. Water moving into a shallow bay or a narrowing harbor may behave differently from water along an open, straight beach. The shape of some bays can make the rise and fall especially large. A river mouth, a narrow channel between rocks, and a broad mudflat can all respond differently to the same offshore tide. Water can still move through a channel around the time a nearby gauge records high or low water. We do not ask people to estimate currents from a tide table. The table is a prediction of water height at a named place. Wind, waves, and weather can alter the conditions a visitor actually encounters.\n\nFor the practical ending, imagine a family arriving after lunch with an hour to explore. Ask them to check the Harbor Point table for the date, local time, height, and whether the water is rising or falling. Suggest arriving with enough time to explore while the water is falling and leaving a generous margin for the walk back. The cove at the far end of the shelf has only one easy footpath, which crosses a low strip of rock. That strip can flood before the pools next to it look any different. There is also a marked trail above the shore that stays open when the shelf is covered. Conditions can differ from the prediction, so tell visitors to pay attention to posted closures and turn back early if waves are reaching the path.\n\nChildren can look for little changes such as a wet rock getting a dry spot, or water beginning to trickle over the rim of a pool. Remind readers to leave shells and animals where they find them and watch their footing on slick rocks. We would like the last paragraph to connect the science to what someone can see in the span of a visit. It should feel like an invitation to look closely at a changing shore.\n",
+  "prompt_tokens": 1018,
+  "chat_no_thinking": true,
+  "tokens_per_run": 320,
+  "seed": 17,
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "ignore_eos": true,
+  "runs": {
+    "sequential": {
+      "tokens": [
+        {
+          "id": 7651,
+          "time_s": 0.1466393992304802,
+          "text": "When"
+        },
+        {
+          "id": 1636,
+          "time_s": 0.16644958406686783,
+          "text": " you"
+        },
+        {
+          "id": 5966,
+          "time_s": 0.18615605682134628,
+          "text": " step"
+        },
+        {
+          "id": 10529,
+          "time_s": 0.2058759517967701,
+          "text": " onto"
+        },
+        {
+          "id": 1278,
+          "time_s": 0.22558061592280865,
+          "text": " the"
+        },
+        {
+          "id": 2136,
+          "time_s": 0.24529153108596802,
+          "text": " over"
+        },
+        {
+          "id": 22406,
+          "time_s": 0.2650972753763199,
+          "text": "look"
+        },
+        {
+          "id": 1044,
+          "time_s": 0.28493789955973625,
+          "text": ","
+        },
+        {
+          "id": 1278,
+          "time_s": 0.3049138840287924,
+          "text": " the"
+        },
+        {
+          "id": 4180,
+          "time_s": 0.3247940205037594,
+          "text": " water"
+        },
+        {
+          "id": 1934,
+          "time_s": 0.3446788638830185,
+          "text": " has"
+        },
+        {
+          "id": 1261,
+          "time_s": 0.36455655843019485,
+          "text": " a"
+        },
+        {
+          "id": 17417,
+          "time_s": 0.38442871160805225,
+          "text": " quiet"
+        },
+        {
+          "id": 7320,
+          "time_s": 0.40434686839580536,
+          "text": " habit"
+        },
+        {
+          "id": 1307,
+          "time_s": 0.4242223221808672,
+          "text": " of"
+        },
+        {
+          "id": 14022,
+          "time_s": 0.444092208519578,
+          "text": " changing"
+        },
+        {
+          "id": 2549,
+          "time_s": 0.4639691524207592,
+          "text": " what"
+        },
+        {
+          "id": 1636,
+          "time_s": 0.48390707559883595,
+          "text": " you"
+        },
+        {
+          "id": 3219,
+          "time_s": 0.5037664193660021,
+          "text": " see"
+        },
+        {
+          "id": 1562,
+          "time_s": 0.5236200634390116,
+          "text": " from"
+        },
+        {
+          "id": 1925,
+          "time_s": 0.5434892475605011,
+          "text": " one"
+        },
+        {
+          "id": 37913,
+          "time_s": 0.5633691735565662,
+          "text": " glance"
+        },
+        {
+          "id": 1317,
+          "time_s": 0.5833055768162012,
+          "text": " to"
+        },
+        {
+          "id": 1278,
+          "time_s": 0.603340171277523,
+          "text": " the"
+        },
+        {
+          "id": 4275,
+          "time_s": 0.6232168078422546,
+          "text": " next"
+        },
+        {
+          "id": 1046,
+          "time_s": 0.6430903617292643,
+          "text": "."
+        },
+        {
+          "id": 3249,
+          "time_s": 0.6629686467349529,
+          "text": " On"
+        },
+        {
+          "id": 1261,
+          "time_s": 0.6828354708850384,
+          "text": " a"
+        },
+        {
+          "id": 26517,
+          "time_s": 0.7028674948960543,
+          "text": " calm"
+        },
+        {
+          "id": 11828,
+          "time_s": 0.7227395605295897,
+          "text": " morning"
+        },
+        {
+          "id": 1044,
+          "time_s": 0.7426354344934225,
+          "text": ","
+        },
+        {
+          "id": 1494,
+          "time_s": 0.7625225074589252,
+          "text": " it"
+        },
+        {
+          "id": 2188,
+          "time_s": 0.7823860440403223,
+          "text": " may"
+        },
+        {
+          "id": 2985,
+          "time_s": 0.8022565972059965,
+          "text": " look"
+        },
+        {
+          "id": 2479,
+          "time_s": 0.8222769312560558,
+          "text": " like"
+        },
+        {
+          "id": 1278,
+          "time_s": 0.8421495277434587,
+          "text": " the"
+        },
+        {
+          "id": 50523,
+          "time_s": 0.8620188310742378,
+          "text": " shelf"
+        },
+        {
+          "id": 1395,
+          "time_s": 0.8818842247128487,
+          "text": " is"
+        },
+        {
+          "id": 42188,
+          "time_s": 0.9016430918127298,
+          "text": " stationary"
+        },
+        {
+          "id": 1044,
+          "time_s": 0.9215074554085732,
+          "text": ","
+        },
+        {
+          "id": 1809,
+          "time_s": 0.9413876496255398,
+          "text": " but"
+        },
+        {
+          "id": 5628,
+          "time_s": 0.9612670931965113,
+          "text": " give"
+        },
+        {
+          "id": 1494,
+          "time_s": 0.9811236187815666,
+          "text": " it"
+        },
+        {
+          "id": 1261,
+          "time_s": 1.0009920839220285,
+          "text": " a"
+        },
+        {
+          "id": 4517,
+          "time_s": 1.0208635870367289,
+          "text": " few"
+        },
+        {
+          "id": 7334,
+          "time_s": 1.04073647223413,
+          "text": " minutes"
+        },
+        {
+          "id": 1046,
+          "time_s": 1.0606081765145063,
+          "text": "."
+        },
+        {
+          "id": 1349,
+          "time_s": 1.0804850924760103,
+          "text": " A"
+        },
+        {
+          "id": 4369,
+          "time_s": 1.1003572847694159,
+          "text": " particular"
+        },
+        {
+          "id": 9091,
+          "time_s": 1.1202335990965366,
+          "text": " rock"
+        },
+        {
+          "id": 1408,
+          "time_s": 1.140095455572009,
+          "text": " on"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.1599648799747229,
+          "text": " the"
+        },
+        {
+          "id": 4258,
+          "time_s": 1.1798373740166426,
+          "text": " side"
+        },
+        {
+          "id": 2084,
+          "time_s": 1.1997217573225498,
+          "text": " will"
+        },
+        {
+          "id": 2985,
+          "time_s": 1.2195950914174318,
+          "text": " look"
+        },
+        {
+          "id": 18258,
+          "time_s": 1.2394706681370735,
+          "text": " wet"
+        },
+        {
+          "id": 1397,
+          "time_s": 1.2593423910439014,
+          "text": "ter"
+        },
+        {
+          "id": 2224,
+          "time_s": 1.2791968565434217,
+          "text": " than"
+        },
+        {
+          "id": 1494,
+          "time_s": 1.2990756388753653,
+          "text": " it"
+        },
+        {
+          "id": 2697,
+          "time_s": 1.3189602438360453,
+          "text": " did"
+        },
+        {
+          "id": 3066,
+          "time_s": 1.3388501200824976,
+          "text": " before"
+        },
+        {
+          "id": 1044,
+          "time_s": 1.3589210752397776,
+          "text": ","
+        },
+        {
+          "id": 1321,
+          "time_s": 1.378806248307228,
+          "text": " and"
+        },
+        {
+          "id": 1261,
+          "time_s": 1.3986855037510395,
+          "text": " a"
+        },
+        {
+          "id": 71858,
+          "time_s": 1.4185642078518867,
+          "text": " ribbon"
+        },
+        {
+          "id": 1307,
+          "time_s": 1.4384343717247248,
+          "text": " of"
+        },
+        {
+          "id": 8500,
+          "time_s": 1.4583671670407057,
+          "text": " dark"
+        },
+        {
+          "id": 4180,
+          "time_s": 1.4782362524420023,
+          "text": " water"
+        },
+        {
+          "id": 1455,
+          "time_s": 1.498113065958023,
+          "text": " that"
+        },
+        {
+          "id": 10467,
+          "time_s": 1.5179740600287914,
+          "text": " ran"
+        },
+        {
+          "id": 2396,
+          "time_s": 1.5377525761723518,
+          "text": " between"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.557633887976408,
+          "text": " the"
+        },
+        {
+          "id": 34176,
+          "time_s": 1.5775041840970516,
+          "text": " rocks"
+        },
+        {
+          "id": 2084,
+          "time_s": 1.5973749998956919,
+          "text": " will"
+        },
+        {
+          "id": 16402,
+          "time_s": 1.6172464843839407,
+          "text": " thin"
+        },
+        {
+          "id": 4570,
+          "time_s": 1.637115877121687,
+          "text": " until"
+        },
+        {
+          "id": 1494,
+          "time_s": 1.656992930918932,
+          "text": " it"
+        },
+        {
+          "id": 28833,
+          "time_s": 1.6770007871091366,
+          "text": " reaches"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.6970098987221718,
+          "text": " the"
+        },
+        {
+          "id": 10314,
+          "time_s": 1.7168802749365568,
+          "text": " edge"
+        },
+        {
+          "id": 1307,
+          "time_s": 1.7367434687912464,
+          "text": " of"
+        },
+        {
+          "id": 1261,
+          "time_s": 1.7566330637782812,
+          "text": " a"
+        },
+        {
+          "id": 15428,
+          "time_s": 1.7765022702515125,
+          "text": " pool"
+        },
+        {
+          "id": 1046,
+          "time_s": 1.796561375260353,
+          "text": "."
+        },
+        {
+          "id": 20681,
+          "time_s": 1.8164341803640127,
+          "text": " Look"
+        },
+        {
+          "id": 3151,
+          "time_s": 1.836305784061551,
+          "text": " down"
+        },
+        {
+          "id": 6334,
+          "time_s": 1.8562073670327663,
+          "text": " past"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.876140272244811,
+          "text": " the"
+        },
+        {
+          "id": 2093,
+          "time_s": 1.89602704718709,
+          "text": " ra"
+        },
+        {
+          "id": 10409,
+          "time_s": 1.9159224815666676,
+          "text": "iling"
+        },
+        {
+          "id": 1321,
+          "time_s": 1.9357983563095331,
+          "text": " and"
+        },
+        {
+          "id": 1636,
+          "time_s": 1.955686779692769,
+          "text": " you"
+        },
+        {
+          "id": 2084,
+          "time_s": 1.9755827747285366,
+          "text": " will"
+        },
+        {
+          "id": 3219,
+          "time_s": 1.995472326874733,
+          "text": " see"
+        },
+        {
+          "id": 1261,
+          "time_s": 2.015352014452219,
+          "text": " a"
+        },
+        {
+          "id": 22601,
+          "time_s": 2.0352326594293118,
+          "text": " strip"
+        },
+        {
+          "id": 1307,
+          "time_s": 2.0551071520894766,
+          "text": " of"
+        },
+        {
+          "id": 11196,
+          "time_s": 2.074994657188654,
+          "text": " sea"
+        },
+        {
+          "id": 1808,
+          "time_s": 2.094879360869527,
+          "text": "we"
+        },
+        {
+          "id": 1286,
+          "time_s": 2.1147598661482334,
+          "text": "ed"
+        },
+        {
+          "id": 66645,
+          "time_s": 2.1346379797905684,
+          "text": " rooted"
+        },
+        {
+          "id": 2586,
+          "time_s": 2.1545245461165905,
+          "text": " just"
+        },
+        {
+          "id": 5956,
+          "time_s": 2.174286710098386,
+          "text": " below"
+        },
+        {
+          "id": 1278,
+          "time_s": 2.1941672563552856,
+          "text": " the"
+        },
+        {
+          "id": 4691,
+          "time_s": 2.214046359062195,
+          "text": " surface"
+        },
+        {
+          "id": 1046,
+          "time_s": 2.23391817137599,
+          "text": "."
+        },
+        {
+          "id": 1531,
+          "time_s": 2.2538041174411774,
+          "text": " The"
+        },
+        {
+          "id": 50523,
+          "time_s": 2.273677872493863,
+          "text": " shelf"
+        },
+        {
+          "id": 1455,
+          "time_s": 2.2937056869268417,
+          "text": " that"
+        },
+        {
+          "id": 10637,
+          "time_s": 2.313588161021471,
+          "text": " looks"
+        },
+        {
+          "id": 2479,
+          "time_s": 2.333462508395314,
+          "text": " like"
+        },
+        {
+          "id": 1261,
+          "time_s": 2.3533355593681335,
+          "text": " a"
+        },
+        {
+          "id": 2667,
+          "time_s": 2.3732098639011383,
+          "text": " second"
+        },
+        {
+          "id": 29397,
+          "time_s": 2.393094649538398,
+          "text": " beach"
+        },
+        {
+          "id": 1395,
+          "time_s": 2.412968683987856,
+          "text": " is"
+        },
+        {
+          "id": 1605,
+          "time_s": 2.432852139696479,
+          "text": " not"
+        },
+        {
+          "id": 5524,
+          "time_s": 2.4527394138276577,
+          "text": " really"
+        },
+        {
+          "id": 2156,
+          "time_s": 2.4726181980222464,
+          "text": " there"
+        },
+        {
+          "id": 1278,
+          "time_s": 2.4925074111670256,
+          "text": " the"
+        },
+        {
+          "id": 6836,
+          "time_s": 2.5123784467577934,
+          "text": " whole"
+        },
+        {
+          "id": 3950,
+          "time_s": 2.5322503317147493,
+          "text": " day"
+        },
+        {
+          "id": 1046,
+          "time_s": 2.5521279256790876,
+          "text": "."
+        },
+        {
+          "id": 3931,
+          "time_s": 2.572007790207863,
+          "text": " At"
+        },
+        {
+          "id": 4253,
+          "time_s": 2.591889163479209,
+          "text": " low"
+        },
+        {
+          "id": 70227,
+          "time_s": 2.6117694787681103,
+          "text": " tide"
+        },
+        {
+          "id": 1044,
+          "time_s": 2.6316556837409735,
+          "text": ","
+        },
+        {
+          "id": 16402,
+          "time_s": 2.651530846953392,
+          "text": " thin"
+        },
+        {
+          "id": 16120,
+          "time_s": 2.6714234724640846,
+          "text": " rib"
+        },
+        {
+          "id": 44564,
+          "time_s": 2.6913228277117014,
+          "text": "bons"
+        },
+        {
+          "id": 8044,
+          "time_s": 2.711218962445855,
+          "text": " connect"
+        },
+        {
+          "id": 1278,
+          "time_s": 2.7311020959168673,
+          "text": " the"
+        },
+        {
+          "id": 46422,
+          "time_s": 2.7509775198996067,
+          "text": " shore"
+        },
+        {
+          "id": 1317,
+          "time_s": 2.7708558831363916,
+          "text": " to"
+        },
+        {
+          "id": 1278,
+          "time_s": 2.790725229308009,
+          "text": " the"
+        },
+        {
+          "id": 3432,
+          "time_s": 2.8105059042572975,
+          "text": " open"
+        },
+        {
+          "id": 4180,
+          "time_s": 2.830373227596283,
+          "text": " water"
+        },
+        {
+          "id": 1044,
+          "time_s": 2.8502613343298435,
+          "text": ","
+        },
+        {
+          "id": 1321,
+          "time_s": 2.870139056816697,
+          "text": " and"
+        },
+        {
+          "id": 40466,
+          "time_s": 2.890008984133601,
+          "text": " shallow"
+        },
+        {
+          "id": 56456,
+          "time_s": 2.909872155636549,
+          "text": " pools"
+        },
+        {
+          "id": 10235,
+          "time_s": 2.9297612998634577,
+          "text": " reflect"
+        },
+        {
+          "id": 1278,
+          "time_s": 2.9496367555111647,
+          "text": " the"
+        },
+        {
+          "id": 21283,
+          "time_s": 2.9695230312645435,
+          "text": " sky"
+        },
+        {
+          "id": 1046,
+          "time_s": 2.989407455548644,
+          "text": "."
+        },
+        {
+          "id": 1531,
+          "time_s": 3.0092781390994787,
+          "text": " The"
+        },
+        {
+          "id": 8500,
+          "time_s": 3.0291589740663767,
+          "text": " dark"
+        },
+        {
+          "id": 11196,
+          "time_s": 3.049040287733078,
+          "text": " sea"
+        },
+        {
+          "id": 1808,
+          "time_s": 3.0689220633357763,
+          "text": "we"
+        },
+        {
+          "id": 1286,
+          "time_s": 3.088816538453102,
+          "text": "ed"
+        },
+        {
+          "id": 1395,
+          "time_s": 3.10869263112545,
+          "text": " is"
+        },
+        {
+          "id": 2586,
+          "time_s": 3.1285705473273993,
+          "text": " just"
+        },
+        {
+          "id": 5956,
+          "time_s": 3.1484438199549913,
+          "text": " below"
+        },
+        {
+          "id": 1278,
+          "time_s": 3.16831698641181,
+          "text": " the"
+        },
+        {
+          "id": 4180,
+          "time_s": 3.1883015390485525,
+          "text": " water"
+        },
+        {
+          "id": 2839,
+          "time_s": 3.208178335800767,
+          "text": "line"
+        },
+        {
+          "id": 1044,
+          "time_s": 3.22807445935905,
+          "text": ","
+        },
+        {
+          "id": 15267,
+          "time_s": 3.247947422787547,
+          "text": " waiting"
+        },
+        {
+          "id": 1394,
+          "time_s": 3.267832199111581,
+          "text": " for"
+        },
+        {
+          "id": 1278,
+          "time_s": 3.2878814041614532,
+          "text": " the"
+        },
+        {
+          "id": 3178,
+          "time_s": 3.307769987732172,
+          "text": " level"
+        },
+        {
+          "id": 1317,
+          "time_s": 3.327640190720558,
+          "text": " to"
+        },
+        {
+          "id": 11480,
+          "time_s": 3.347513034939766,
+          "text": " drop"
+        },
+        {
+          "id": 1046,
+          "time_s": 3.367392610758543,
+          "text": "."
+        },
+        {
+          "id": 2813,
+          "time_s": 3.387308444827795,
+          "text": " As"
+        },
+        {
+          "id": 1278,
+          "time_s": 3.4071990102529526,
+          "text": " the"
+        },
+        {
+          "id": 4180,
+          "time_s": 3.427069643512368,
+          "text": " water"
+        },
+        {
+          "id": 55705,
+          "time_s": 3.4468355793505907,
+          "text": " rises"
+        },
+        {
+          "id": 2790,
+          "time_s": 3.466721272096038,
+          "text": " again"
+        },
+        {
+          "id": 1044,
+          "time_s": 3.4867657478898764,
+          "text": ","
+        },
+        {
+          "id": 2725,
+          "time_s": 3.5066506918519735,
+          "text": " most"
+        },
+        {
+          "id": 1307,
+          "time_s": 3.526539847254753,
+          "text": " of"
+        },
+        {
+          "id": 1278,
+          "time_s": 3.5464170407503843,
+          "text": " the"
+        },
+        {
+          "id": 50523,
+          "time_s": 3.56631488725543,
+          "text": " shelf"
+        },
+        {
+          "id": 1395,
+          "time_s": 3.5862107314169407,
+          "text": " is"
+        },
+        {
+          "id": 16052,
+          "time_s": 3.6061099227517843,
+          "text": " hidden"
+        },
+        {
+          "id": 1321,
+          "time_s": 3.625987349078059,
+          "text": " and"
+        },
+        {
+          "id": 22140,
+          "time_s": 3.64587764441967,
+          "text": " waves"
+        },
+        {
+          "id": 8132,
+          "time_s": 3.6657635681331158,
+          "text": " reach"
+        },
+        {
+          "id": 1278,
+          "time_s": 3.6856461837887764,
+          "text": " the"
+        },
+        {
+          "id": 7537,
+          "time_s": 3.705531308427453,
+          "text": " foot"
+        },
+        {
+          "id": 1307,
+          "time_s": 3.7254004012793303,
+          "text": " of"
+        },
+        {
+          "id": 1278,
+          "time_s": 3.745270447805524,
+          "text": " the"
+        },
+        {
+          "id": 81468,
+          "time_s": 3.7651576921343803,
+          "text": " cliff"
+        },
+        {
+          "id": 1046,
+          "time_s": 3.7850276064127684,
+          "text": "."
+        },
+        {
+          "id": 1531,
+          "time_s": 3.8049078788608313,
+          "text": " The"
+        },
+        {
+          "id": 2879,
+          "time_s": 3.824782155454159,
+          "text": " same"
+        },
+        {
+          "id": 24641,
+          "time_s": 3.8446671701967716,
+          "text": " patch"
+        },
+        {
+          "id": 1307,
+          "time_s": 3.864548632875085,
+          "text": " of"
+        },
+        {
+          "id": 5471,
+          "time_s": 3.8844336178153753,
+          "text": " land"
+        },
+        {
+          "id": 1636,
+          "time_s": 3.9042952433228493,
+          "text": " you"
+        },
+        {
+          "id": 1736,
+          "time_s": 3.924180908128619,
+          "text": " have"
+        },
+        {
+          "id": 5314,
+          "time_s": 3.9440561421215534,
+          "text": " already"
+        },
+        {
+          "id": 15477,
+          "time_s": 3.9639441557228565,
+          "text": " walked"
+        },
+        {
+          "id": 2084,
+          "time_s": 3.9838196597993374,
+          "text": " will"
+        },
+        {
+          "id": 9012,
+          "time_s": 4.003702886402607,
+          "text": " soon"
+        },
+        {
+          "id": 1402,
+          "time_s": 4.023588068783283,
+          "text": " be"
+        },
+        {
+          "id": 80400,
+          "time_s": 4.043463734909892,
+          "text": " underwater"
+        },
+        {
+          "id": 1338,
+          "time_s": 4.063337408006191,
+          "text": ".\n\n"
+        },
+        {
+          "id": 1784,
+          "time_s": 4.083104534074664,
+          "text": "The"
+        },
+        {
+          "id": 11373,
+          "time_s": 4.102999987080693,
+          "text": " pull"
+        },
+        {
+          "id": 1395,
+          "time_s": 4.122890401631594,
+          "text": " is"
+        },
+        {
+          "id": 1605,
+          "time_s": 4.142769634723663,
+          "text": " not"
+        },
+        {
+          "id": 1261,
+          "time_s": 4.1626696810126305,
+          "text": " a"
+        },
+        {
+          "id": 2786,
+          "time_s": 4.182699905708432,
+          "text": " hand"
+        },
+        {
+          "id": 59794,
+          "time_s": 4.2025718204677105,
+          "text": " catching"
+        },
+        {
+          "id": 1261,
+          "time_s": 4.222453415393829,
+          "text": " a"
+        },
+        {
+          "id": 50194,
+          "time_s": 4.2423486690968275,
+          "text": " rope"
+        },
+        {
+          "id": 1505,
+          "time_s": 4.262229435145855,
+          "text": " or"
+        },
+        {
+          "id": 1261,
+          "time_s": 4.282161587849259,
+          "text": " a"
+        },
+        {
+          "id": 11144,
+          "time_s": 4.302086843177676,
+          "text": " wave"
+        },
+        {
+          "id": 55628,
+          "time_s": 4.321969198063016,
+          "text": " climbing"
+        },
+        {
+          "id": 1278,
+          "time_s": 4.3418649435043335,
+          "text": " the"
+        },
+        {
+          "id": 46422,
+          "time_s": 4.361765775829554,
+          "text": " shore"
+        },
+        {
+          "id": 1046,
+          "time_s": 4.381644641980529,
+          "text": "."
+        },
+        {
+          "id": 1531,
+          "time_s": 4.401521654799581,
+          "text": " The"
+        },
+        {
+          "id": 24556,
+          "time_s": 4.421403329819441,
+          "text": " Moon"
+        },
+        {
+          "id": 2190,
+          "time_s": 4.441290216520429,
+          "text": "’s"
+        },
+        {
+          "id": 34209,
+          "time_s": 4.461178299039602,
+          "text": " gravity"
+        },
+        {
+          "id": 3120,
+          "time_s": 4.481068983674049,
+          "text": " does"
+        },
+        {
+          "id": 1605,
+          "time_s": 4.500941019505262,
+          "text": " not"
+        },
+        {
+          "id": 2196,
+          "time_s": 4.520843233913183,
+          "text": " work"
+        },
+        {
+          "id": 1278,
+          "time_s": 4.540717758238316,
+          "text": " the"
+        },
+        {
+          "id": 2879,
+          "time_s": 4.560604572296143,
+          "text": " same"
+        },
+        {
+          "id": 1408,
+          "time_s": 4.580492667853832,
+          "text": " on"
+        },
+        {
+          "id": 3387,
+          "time_s": 4.600366780534387,
+          "text": " every"
+        },
+        {
+          "id": 34158,
+          "time_s": 4.620264494791627,
+          "text": " inch"
+        },
+        {
+          "id": 1307,
+          "time_s": 4.640139970928431,
+          "text": " of"
+        },
+        {
+          "id": 1278,
+          "time_s": 4.660026755183935,
+          "text": " the"
+        },
+        {
+          "id": 15248,
+          "time_s": 4.679918739944696,
+          "text": " Earth"
+        },
+        {
+          "id": 1046,
+          "time_s": 4.699817793443799,
+          "text": "."
+        },
+        {
+          "id": 2157,
+          "time_s": 4.719578018411994,
+          "text": " It"
+        },
+        {
+          "id": 55888,
+          "time_s": 4.739457851275802,
+          "text": " pulls"
+        },
+        {
+          "id": 1261,
+          "time_s": 4.759364968165755,
+          "text": " a"
+        },
+        {
+          "id": 4945,
+          "time_s": 4.779257772490382,
+          "text": " little"
+        },
+        {
+          "id": 31709,
+          "time_s": 4.7991323079913855,
+          "text": " harder"
+        },
+        {
+          "id": 1408,
+          "time_s": 4.819006560370326,
+          "text": " on"
+        },
+        {
+          "id": 1278,
+          "time_s": 4.838897796347737,
+          "text": " the"
+        },
+        {
+          "id": 4258,
+          "time_s": 4.858781289309263,
+          "text": " side"
+        },
+        {
+          "id": 1307,
+          "time_s": 4.878790175542235,
+          "text": " of"
+        },
+        {
+          "id": 2948,
+          "time_s": 4.898680219426751,
+          "text": " our"
+        },
+        {
+          "id": 21106,
+          "time_s": 4.918577333912253,
+          "text": " planet"
+        },
+        {
+          "id": 36418,
+          "time_s": 4.938467038795352,
+          "text": " nearest"
+        },
+        {
+          "id": 1278,
+          "time_s": 4.958352843299508,
+          "text": " the"
+        },
+        {
+          "id": 24556,
+          "time_s": 4.978249095380306,
+          "text": " Moon"
+        },
+        {
+          "id": 1321,
+          "time_s": 4.998144650831819,
+          "text": " and"
+        },
+        {
+          "id": 1261,
+          "time_s": 5.018025586381555,
+          "text": " a"
+        },
+        {
+          "id": 4945,
+          "time_s": 5.037896351888776,
+          "text": " little"
+        },
+        {
+          "id": 4289,
+          "time_s": 5.057780494913459,
+          "text": " less"
+        },
+        {
+          "id": 16369,
+          "time_s": 5.077661380171776,
+          "text": " strongly"
+        },
+        {
+          "id": 1408,
+          "time_s": 5.0975341238081455,
+          "text": " on"
+        },
+        {
+          "id": 1278,
+          "time_s": 5.117411687970161,
+          "text": " the"
+        },
+        {
+          "id": 4955,
+          "time_s": 5.137299612164497,
+          "text": " far"
+        },
+        {
+          "id": 4258,
+          "time_s": 5.157184086740017,
+          "text": " side"
+        },
+        {
+          "id": 1046,
+          "time_s": 5.177079131826758,
+          "text": "."
+        },
+        {
+          "id": 2157,
+          "time_s": 5.196953015401959,
+          "text": " It"
+        },
+        {
+          "id": 1395,
+          "time_s": 5.216848202049732,
+          "text": " is"
+        },
+        {
+          "id": 1455,
+          "time_s": 5.236735746264458,
+          "text": " that"
+        },
+        {
+          "id": 6592,
+          "time_s": 5.256619978696108,
+          "text": " difference"
+        },
+        {
+          "id": 1455,
+          "time_s": 5.276512235403061,
+          "text": " that"
+        },
+        {
+          "id": 31444,
+          "time_s": 5.296399179846048,
+          "text": " shapes"
+        },
+        {
+          "id": 1278,
+          "time_s": 5.316299194470048,
+          "text": " the"
+        },
+        {
+          "id": 5965,
+          "time_s": 5.336187668144703,
+          "text": " pattern"
+        },
+        {
+          "id": 1046,
+          "time_s": 5.355986703187227,
+          "text": "."
+        },
+        {
+          "id": 49662,
+          "time_s": 5.375935295596719,
+          "text": " Think"
+        },
+        {
+          "id": 1307,
+          "time_s": 5.395821571350098,
+          "text": " of"
+        },
+        {
+          "id": 2295,
+          "time_s": 5.415718074887991,
+          "text": " two"
+        },
+        {
+          "id": 8927,
+          "time_s": 5.435606820508838,
+          "text": " broad"
+        },
+        {
+          "id": 9833,
+          "time_s": 5.455489756539464,
+          "text": " regions"
+        },
+        {
+          "id": 1307,
+          "time_s": 5.475375652313232,
+          "text": " of"
+        },
+        {
+          "id": 4853,
+          "time_s": 5.495253976434469,
+          "text": " higher"
+        },
+        {
+          "id": 4180,
+          "time_s": 5.515140067785978,
+          "text": " water"
+        },
+        {
+          "id": 1408,
+          "time_s": 5.535021893680096,
+          "text": " on"
+        },
+        {
+          "id": 1261,
+          "time_s": 5.55490392819047,
+          "text": " a"
+        },
+        {
+          "id": 41110,
+          "time_s": 5.57479690387845,
+          "text": " simplified"
+        },
+        {
+          "id": 15248,
+          "time_s": 5.5946826077997684,
+          "text": " Earth"
+        },
+        {
+          "id": 1046,
+          "time_s": 5.614573800936341,
+          "text": "."
+        },
+        {
+          "id": 12238,
+          "time_s": 5.6344584953039885,
+          "text": " Because"
+        },
+        {
+          "id": 2948,
+          "time_s": 5.654341239482164,
+          "text": " our"
+        },
+        {
+          "id": 21106,
+          "time_s": 5.6742385644465685,
+          "text": " planet"
+        },
+        {
+          "id": 91432,
+          "time_s": 5.69412536919117,
+          "text": " spins"
+        },
+        {
+          "id": 1044,
+          "time_s": 5.7140156757086515,
+          "text": ","
+        },
+        {
+          "id": 1278,
+          "time_s": 5.733891079202294,
+          "text": " the"
+        },
+        {
+          "id": 16422,
+          "time_s": 5.7537786941975355,
+          "text": " coast"
+        },
+        {
+          "id": 3120,
+          "time_s": 5.773659257218242,
+          "text": " does"
+        },
+        {
+          "id": 1605,
+          "time_s": 5.793541820719838,
+          "text": " not"
+        },
+        {
+          "id": 3679,
+          "time_s": 5.813425287604332,
+          "text": " stand"
+        },
+        {
+          "id": 3637,
+          "time_s": 5.8333145417273045,
+          "text": " still"
+        },
+        {
+          "id": 1294,
+          "time_s": 5.853192886337638,
+          "text": " in"
+        },
+        {
+          "id": 1455,
+          "time_s": 5.873099979013205,
+          "text": " that"
+        },
+        {
+          "id": 5965,
+          "time_s": 5.892982356250286,
+          "text": " pattern"
+        },
+        {
+          "id": 1046,
+          "time_s": 5.91287606023252,
+          "text": "."
+        },
+        {
+          "id": 51648,
+          "time_s": 5.932768784463406,
+          "text": " Harbor"
+        },
+        {
+          "id": 12235,
+          "time_s": 5.952651547268033,
+          "text": " Point"
+        },
+        {
+          "id": 1395,
+          "time_s": 5.972559804096818,
+          "text": " is"
+        },
+        {
+          "id": 9523,
+          "time_s": 5.99232367798686,
+          "text": " carried"
+        },
+        {
+          "id": 2645,
+          "time_s": 6.012213744223118,
+          "text": " through"
+        },
+        {
+          "id": 1494,
+          "time_s": 6.03211304731667,
+          "text": " it"
+        },
+        {
+          "id": 1044,
+          "time_s": 6.0519989393651485,
+          "text": ","
+        },
+        {
+          "id": 1799,
+          "time_s": 6.071894034743309,
+          "text": " which"
+        },
+        {
+          "id": 1395,
+          "time_s": 6.091791128739715,
+          "text": " is"
+        },
+        {
+          "id": 5782,
+          "time_s": 6.111673543229699,
+          "text": " why"
+        },
+        {
+          "id": 1278,
+          "time_s": 6.13156995922327,
+          "text": " the"
+        },
+        {
+          "id": 1257,
+          "time_s": 6.151455333456397,
+          "text": " t"
+        },
+        {
+          "id": 3512,
+          "time_s": 6.171331387013197,
+          "text": "ides"
+        },
+        {
+          "id": 3930,
+          "time_s": 6.191204063594341,
+          "text": " come"
+        },
+        {
+          "id": 1321,
+          "time_s": 6.211097206920385,
+          "text": " and"
+        },
+        {
+          "id": 1974,
+          "time_s": 6.230975830927491,
+          "text": " go"
+        },
+        {
+          "id": 1294,
+          "time_s": 6.250852996483445,
+          "text": " in"
+        },
+        {
+          "id": 1261,
+          "time_s": 6.27075563184917,
+          "text": " a"
+        },
+        {
+          "id": 25768,
+          "time_s": 6.290649875998497,
+          "text": " steady"
+        },
+        {
+          "id": 36141,
+          "time_s": 6.310528399422765,
+          "text": " rhythm"
+        },
+        {
+          "id": 1046,
+          "time_s": 6.330403663218021,
+          "text": "."
+        },
+        {
+          "id": 1531,
+          "time_s": 6.350285839289427,
+          "text": " The"
+        },
+        {
+          "id": 3145,
+          "time_s": 6.370174473151565,
+          "text": " real"
+        },
+        {
+          "id": 110326,
+          "time_s": 6.390055228024721,
+          "text": " oceans"
+        },
+        {
+          "id": 1584,
+          "time_s": 6.409939223900437,
+          "text": " are"
+        },
+        {
+          "id": 27484,
+          "time_s": 6.429846856743097,
+          "text": " busy"
+        },
+        {
+          "id": 1454,
+          "time_s": 6.449738861992955,
+          "text": " with"
+        },
+        {
+          "id": 41227,
+          "time_s": 6.469626195728779,
+          "text": " currents"
+        },
+        {
+          "id": 1321,
+          "time_s": 6.48951924033463,
+          "text": " and"
+        }
+      ],
+      "passes": 1276
+    },
+    "fast": {
+      "tokens": [
+        {
+          "id": 42926,
+          "time_s": 0.14635727368295193,
+          "text": "Welcome"
+        },
+        {
+          "id": 1317,
+          "time_s": 0.17954416573047638,
+          "text": " to"
+        },
+        {
+          "id": 51648,
+          "time_s": 0.187902444973588,
+          "text": " Harbor"
+        },
+        {
+          "id": 12235,
+          "time_s": 0.1962525136768818,
+          "text": " Point"
+        },
+        {
+          "id": 1046,
+          "time_s": 0.20461838506162167,
+          "text": "."
+        },
+        {
+          "id": 8956,
+          "time_s": 0.21299061551690102,
+          "text": " From"
+        },
+        {
+          "id": 1278,
+          "time_s": 0.22135543450713158,
+          "text": " the"
+        },
+        {
+          "id": 2136,
+          "time_s": 0.2297271378338337,
+          "text": " over"
+        },
+        {
+          "id": 22406,
+          "time_s": 0.2381042167544365,
+          "text": "look"
+        },
+        {
+          "id": 1044,
+          "time_s": 0.2464303057640791,
+          "text": ","
+        },
+        {
+          "id": 1278,
+          "time_s": 0.25476464442908764,
+          "text": " the"
+        },
+        {
+          "id": 2158,
+          "time_s": 0.2714738566428423,
+          "text": " first"
+        },
+        {
+          "id": 6588,
+          "time_s": 0.27984740771353245,
+          "text": " thing"
+        },
+        {
+          "id": 1636,
+          "time_s": 0.28823498636484146,
+          "text": " you"
+        },
+        {
+          "id": 7372,
+          "time_s": 0.2966085094958544,
+          "text": "’ll"
+        },
+        {
+          "id": 3219,
+          "time_s": 0.30497487634420395,
+          "text": " see"
+        },
+        {
+          "id": 1395,
+          "time_s": 0.31330709904432297,
+          "text": " is"
+        },
+        {
+          "id": 1455,
+          "time_s": 0.3215934280306101,
+          "text": " that"
+        },
+        {
+          "id": 8500,
+          "time_s": 0.3465878292918205,
+          "text": " dark"
+        },
+        {
+          "id": 71858,
+          "time_s": 0.3549760412424803,
+          "text": " ribbon"
+        },
+        {
+          "id": 1307,
+          "time_s": 0.36334630101919174,
+          "text": " of"
+        },
+        {
+          "id": 4180,
+          "time_s": 0.371707770973444,
+          "text": " water"
+        },
+        {
+          "id": 73513,
+          "time_s": 0.3800700008869171,
+          "text": " tucked"
+        },
+        {
+          "id": 25136,
+          "time_s": 0.38845039159059525,
+          "text": " beneath"
+        },
+        {
+          "id": 1278,
+          "time_s": 0.3968173209577799,
+          "text": " the"
+        },
+        {
+          "id": 2093,
+          "time_s": 0.4051891304552555,
+          "text": " ra"
+        },
+        {
+          "id": 10409,
+          "time_s": 0.4135621413588524,
+          "text": "iling"
+        },
+        {
+          "id": 1046,
+          "time_s": 0.4221298526972532,
+          "text": "."
+        },
+        {
+          "id": 3931,
+          "time_s": 0.4304987024515867,
+          "text": " At"
+        },
+        {
+          "id": 1261,
+          "time_s": 0.43885332345962524,
+          "text": " a"
+        },
+        {
+          "id": 4253,
+          "time_s": 0.4472219627350569,
+          "text": " low"
+        },
+        {
+          "id": 70227,
+          "time_s": 0.45559276454150677,
+          "text": " tide"
+        },
+        {
+          "id": 1278,
+          "time_s": 0.46396045200526714,
+          "text": " the"
+        },
+        {
+          "id": 14038,
+          "time_s": 0.47233028523623943,
+          "text": " flat"
+        },
+        {
+          "id": 50523,
+          "time_s": 0.48070403560996056,
+          "text": " shelf"
+        },
+        {
+          "id": 1307,
+          "time_s": 0.48907003551721573,
+          "text": " of"
+        },
+        {
+          "id": 9091,
+          "time_s": 0.4974370151758194,
+          "text": " rock"
+        },
+        {
+          "id": 1408,
+          "time_s": 0.5058228373527527,
+          "text": " on"
+        },
+        {
+          "id": 1593,
+          "time_s": 0.5141961760818958,
+          "text": " this"
+        },
+        {
+          "id": 4258,
+          "time_s": 0.5227242577821016,
+          "text": " side"
+        },
+        {
+          "id": 10637,
+          "time_s": 0.5310955569148064,
+          "text": " looks"
+        },
+        {
+          "id": 7115,
+          "time_s": 0.5394756067544222,
+          "text": " almost"
+        },
+        {
+          "id": 2479,
+          "time_s": 0.5478500686585903,
+          "text": " like"
+        },
+        {
+          "id": 1261,
+          "time_s": 0.5562140494585037,
+          "text": " a"
+        },
+        {
+          "id": 2667,
+          "time_s": 0.5645790696144104,
+          "text": " second"
+        },
+        {
+          "id": 29397,
+          "time_s": 0.5729426592588425,
+          "text": " beach"
+        },
+        {
+          "id": 1046,
+          "time_s": 0.5813205894082785,
+          "text": "."
+        },
+        {
+          "id": 111566,
+          "time_s": 0.5897019580006599,
+          "text": " Thin"
+        },
+        {
+          "id": 6896,
+          "time_s": 0.5980712007731199,
+          "text": " lines"
+        },
+        {
+          "id": 1307,
+          "time_s": 0.6064530089497566,
+          "text": " of"
+        },
+        {
+          "id": 4180,
+          "time_s": 0.6148222014307976,
+          "text": " water"
+        },
+        {
+          "id": 3160,
+          "time_s": 0.6231942716985941,
+          "text": " run"
+        },
+        {
+          "id": 2396,
+          "time_s": 0.6315750014036894,
+          "text": " between"
+        },
+        {
+          "id": 1278,
+          "time_s": 0.6399439703673124,
+          "text": " the"
+        },
+        {
+          "id": 39696,
+          "time_s": 0.6483216732740402,
+          "text": " stones"
+        },
+        {
+          "id": 1044,
+          "time_s": 0.6566963326185942,
+          "text": ","
+        },
+        {
+          "id": 1321,
+          "time_s": 0.6650595124810934,
+          "text": " and"
+        },
+        {
+          "id": 1278,
+          "time_s": 0.6734264325350523,
+          "text": " the"
+        },
+        {
+          "id": 10341,
+          "time_s": 0.6818030327558517,
+          "text": " shall"
+        },
+        {
+          "id": 15575,
+          "time_s": 0.6901430934667587,
+          "text": "ows"
+        },
+        {
+          "id": 2015,
+          "time_s": 0.6984683629125357,
+          "text": " up"
+        },
+        {
+          "id": 3977,
+          "time_s": 0.7150273658335209,
+          "text": " top"
+        },
+        {
+          "id": 6347,
+          "time_s": 0.7400029543787241,
+          "text": " catch"
+        },
+        {
+          "id": 1278,
+          "time_s": 0.7483791448175907,
+          "text": " the"
+        },
+        {
+          "id": 4391,
+          "time_s": 0.7567389365285635,
+          "text": " light"
+        },
+        {
+          "id": 1044,
+          "time_s": 0.7650245763361454,
+          "text": ","
+        },
+        {
+          "id": 19826,
+          "time_s": 0.7899460773915052,
+          "text": " turning"
+        },
+        {
+          "id": 2203,
+          "time_s": 0.8066573869436979,
+          "text": " into"
+        },
+        {
+          "id": 40466,
+          "time_s": 0.815029526129365,
+          "text": " shallow"
+        },
+        {
+          "id": 56456,
+          "time_s": 0.8234077170491219,
+          "text": " pools"
+        },
+        {
+          "id": 1455,
+          "time_s": 0.8317840695381165,
+          "text": " that"
+        },
+        {
+          "id": 6274,
+          "time_s": 0.8401677086949348,
+          "text": " seem"
+        },
+        {
+          "id": 1317,
+          "time_s": 0.8485395293682814,
+          "text": " to"
+        },
+        {
+          "id": 5864,
+          "time_s": 0.8569108489900827,
+          "text": " hold"
+        },
+        {
+          "id": 1278,
+          "time_s": 0.8652856089174747,
+          "text": " the"
+        },
+        {
+          "id": 21283,
+          "time_s": 0.8736491091549397,
+          "text": " sky"
+        },
+        {
+          "id": 1046,
+          "time_s": 0.8820256497710943,
+          "text": "."
+        },
+        {
+          "id": 1349,
+          "time_s": 0.8904025889933109,
+          "text": " A"
+        },
+        {
+          "id": 4517,
+          "time_s": 0.8987900801002979,
+          "text": " few"
+        },
+        {
+          "id": 7334,
+          "time_s": 0.9071448612958193,
+          "text": " minutes"
+        },
+        {
+          "id": 4025,
+          "time_s": 0.915509020909667,
+          "text": " later"
+        },
+        {
+          "id": 1044,
+          "time_s": 0.9238758813589811,
+          "text": ","
+        },
+        {
+          "id": 1636,
+          "time_s": 0.9322528410702944,
+          "text": " you"
+        },
+        {
+          "id": 4139,
+          "time_s": 0.940617872402072,
+          "text": " might"
+        },
+        {
+          "id": 15803,
+          "time_s": 0.9489893727004528,
+          "text": " notice"
+        },
+        {
+          "id": 1455,
+          "time_s": 0.9573545604944229,
+          "text": " that"
+        },
+        {
+          "id": 1278,
+          "time_s": 0.9657329227775335,
+          "text": " the"
+        },
+        {
+          "id": 4180,
+          "time_s": 0.974108612164855,
+          "text": " water"
+        },
+        {
+          "id": 1934,
+          "time_s": 0.9824742134660482,
+          "text": " has"
+        },
+        {
+          "id": 111458,
+          "time_s": 0.9908521920442581,
+          "text": " crept"
+        },
+        {
+          "id": 57217,
+          "time_s": 0.9992422722280025,
+          "text": " farther"
+        },
+        {
+          "id": 3151,
+          "time_s": 1.0076217148452997,
+          "text": " down"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.0160084757953882,
+          "text": " the"
+        },
+        {
+          "id": 81468,
+          "time_s": 1.024397674947977,
+          "text": " cliff"
+        },
+        {
+          "id": 1046,
+          "time_s": 1.032726377248764,
+          "text": "."
+        },
+        {
+          "id": 3367,
+          "time_s": 1.0410650856792927,
+          "text": " If"
+        },
+        {
+          "id": 1636,
+          "time_s": 1.0577347464859486,
+          "text": " you"
+        },
+        {
+          "id": 2862,
+          "time_s": 1.0660781264305115,
+          "text": " point"
+        },
+        {
+          "id": 1513,
+          "time_s": 1.0826995894312859,
+          "text": " at"
+        },
+        {
+          "id": 1261,
+          "time_s": 1.0994090363383293,
+          "text": " a"
+        },
+        {
+          "id": 4369,
+          "time_s": 1.1077857371419668,
+          "text": " particular"
+        },
+        {
+          "id": 24641,
+          "time_s": 1.1163129396736622,
+          "text": " patch"
+        },
+        {
+          "id": 1307,
+          "time_s": 1.124688409268856,
+          "text": " of"
+        },
+        {
+          "id": 9091,
+          "time_s": 1.1330654881894588,
+          "text": " rock"
+        },
+        {
+          "id": 1044,
+          "time_s": 1.1414435412734747,
+          "text": ","
+        },
+        {
+          "id": 1278,
+          "time_s": 1.1497842408716679,
+          "text": " the"
+        },
+        {
+          "id": 18258,
+          "time_s": 1.1581362411379814,
+          "text": " wet"
+        },
+        {
+          "id": 3110,
+          "time_s": 1.1747891008853912,
+          "text": " line"
+        },
+        {
+          "id": 2084,
+          "time_s": 1.1833252906799316,
+          "text": " will"
+        },
+        {
+          "id": 1736,
+          "time_s": 1.2000405807048082,
+          "text": " have"
+        },
+        {
+          "id": 8628,
+          "time_s": 1.2083693202584982,
+          "text": " moved"
+        },
+        {
+          "id": 1046,
+          "time_s": 1.2168501131236553,
+          "text": "."
+        },
+        {
+          "id": 5646,
+          "time_s": 1.2335473634302616,
+          "text": " That"
+        },
+        {
+          "id": 8455,
+          "time_s": 1.2419499848037958,
+          "text": " slow"
+        },
+        {
+          "id": 47797,
+          "time_s": 1.2502625044435263,
+          "text": " climb"
+        },
+        {
+          "id": 3151,
+          "time_s": 1.2585893534123898,
+          "text": " down"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.2753035742789507,
+          "text": " the"
+        },
+        {
+          "id": 50523,
+          "time_s": 1.3003085646778345,
+          "text": " shelf"
+        },
+        {
+          "id": 1395,
+          "time_s": 1.3086900562047958,
+          "text": " is"
+        },
+        {
+          "id": 70227,
+          "time_s": 1.3170790765434504,
+          "text": " tide"
+        },
+        {
+          "id": 11090,
+          "time_s": 1.3254576064646244,
+          "text": " moving"
+        },
+        {
+          "id": 1294,
+          "time_s": 1.333833796903491,
+          "text": " in"
+        },
+        {
+          "id": 19963,
+          "time_s": 1.342200806364417,
+          "text": " plain"
+        },
+        {
+          "id": 3719,
+          "time_s": 1.3505757171660662,
+          "text": " view"
+        },
+        {
+          "id": 1044,
+          "time_s": 1.3589578680694103,
+          "text": ","
+        },
+        {
+          "id": 1321,
+          "time_s": 1.3674835283309221,
+          "text": " and"
+        },
+        {
+          "id": 1636,
+          "time_s": 1.3758592382073402,
+          "text": " you"
+        },
+        {
+          "id": 6417,
+          "time_s": 1.3842090982943773,
+          "text": "’re"
+        },
+        {
+          "id": 14234,
+          "time_s": 1.392569588497281,
+          "text": " holding"
+        },
+        {
+          "id": 1494,
+          "time_s": 1.4094138890504837,
+          "text": " it"
+        },
+        {
+          "id": 1294,
+          "time_s": 1.4177860487252474,
+          "text": " in"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.4261626116931438,
+          "text": " the"
+        },
+        {
+          "id": 36631,
+          "time_s": 1.4345292802900076,
+          "text": " palm"
+        },
+        {
+          "id": 1307,
+          "time_s": 1.4429070111364126,
+          "text": " of"
+        },
+        {
+          "id": 2143,
+          "time_s": 1.451291861012578,
+          "text": " your"
+        },
+        {
+          "id": 8004,
+          "time_s": 1.4596324525773525,
+          "text": " hands"
+        },
+        {
+          "id": 2586,
+          "time_s": 1.4679722003638744,
+          "text": " just"
+        },
+        {
+          "id": 1536,
+          "time_s": 1.484672013670206,
+          "text": " by"
+        },
+        {
+          "id": 15866,
+          "time_s": 1.4930410627275705,
+          "text": " standing"
+        },
+        {
+          "id": 3637,
+          "time_s": 1.5014300737529993,
+          "text": " still"
+        },
+        {
+          "id": 2730,
+          "time_s": 1.5098648127168417,
+          "text": " long"
+        },
+        {
+          "id": 6171,
+          "time_s": 1.5182566121220589,
+          "text": " enough"
+        },
+        {
+          "id": 1317,
+          "time_s": 1.5266362056136131,
+          "text": " to"
+        },
+        {
+          "id": 15803,
+          "time_s": 1.5349687840789557,
+          "text": " notice"
+        },
+        {
+          "id": 1338,
+          "time_s": 1.5433107241988182,
+          "text": ".\n\n"
+        },
+        {
+          "id": 39059,
+          "time_s": 1.559986924752593,
+          "text": "People"
+        },
+        {
+          "id": 4237,
+          "time_s": 1.5683042854070663,
+          "text": " ask"
+        },
+        {
+          "id": 1261,
+          "time_s": 1.5850195046514273,
+          "text": " a"
+        },
+        {
+          "id": 6715,
+          "time_s": 1.593367526307702,
+          "text": " lot"
+        },
+        {
+          "id": 5627,
+          "time_s": 1.6017111167311668,
+          "text": " whether"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.6184222493320704,
+          "text": " the"
+        },
+        {
+          "id": 24556,
+          "time_s": 1.6268139574676752,
+          "text": " Moon"
+        },
+        {
+          "id": 7442,
+          "time_s": 1.63521071895957,
+          "text": " actually"
+        },
+        {
+          "id": 55888,
+          "time_s": 1.6435866989195347,
+          "text": " pulls"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.6519660986959934,
+          "text": " the"
+        },
+        {
+          "id": 11196,
+          "time_s": 1.6603386886417866,
+          "text": " sea"
+        },
+        {
+          "id": 2015,
+          "time_s": 1.6687211208045483,
+          "text": " up"
+        },
+        {
+          "id": 1044,
+          "time_s": 1.6771177612245083,
+          "text": ","
+        },
+        {
+          "id": 1321,
+          "time_s": 1.6854649502784014,
+          "text": " and"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.6938114110380411,
+          "text": " the"
+        },
+        {
+          "id": 4832,
+          "time_s": 1.710566921159625,
+          "text": " answer"
+        },
+        {
+          "id": 1395,
+          "time_s": 1.7189427725970745,
+          "text": " is"
+        },
+        {
+          "id": 14842,
+          "time_s": 1.727326100692153,
+          "text": " yes"
+        },
+        {
+          "id": 1044,
+          "time_s": 1.7357043735682964,
+          "text": ","
+        },
+        {
+          "id": 1809,
+          "time_s": 1.744081912562251,
+          "text": " but"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.752457182854414,
+          "text": " the"
+        },
+        {
+          "id": 11373,
+          "time_s": 1.7608436848968267,
+          "text": " pull"
+        },
+        {
+          "id": 1395,
+          "time_s": 1.7692341450601816,
+          "text": " is"
+        },
+        {
+          "id": 1261,
+          "time_s": 1.7776188142597675,
+          "text": " a"
+        },
+        {
+          "id": 5659,
+          "time_s": 1.7859999742358923,
+          "text": " bit"
+        },
+        {
+          "id": 2081,
+          "time_s": 1.794387275353074,
+          "text": " more"
+        },
+        {
+          "id": 43938,
+          "time_s": 1.8027847576886415,
+          "text": " subtle"
+        },
+        {
+          "id": 2224,
+          "time_s": 1.8111974243074656,
+          "text": " than"
+        },
+        {
+          "id": 1494,
+          "time_s": 1.8195887450128794,
+          "text": " it"
+        },
+        {
+          "id": 18267,
+          "time_s": 1.82798289693892,
+          "text": " sounds"
+        },
+        {
+          "id": 1046,
+          "time_s": 1.8363673575222492,
+          "text": "."
+        },
+        {
+          "id": 1531,
+          "time_s": 1.844745496287942,
+          "text": " The"
+        },
+        {
+          "id": 24556,
+          "time_s": 1.8531310372054577,
+          "text": " Moon"
+        },
+        {
+          "id": 2190,
+          "time_s": 1.86151709780097,
+          "text": "’s"
+        },
+        {
+          "id": 34209,
+          "time_s": 1.8699175883084536,
+          "text": " gravity"
+        },
+        {
+          "id": 47522,
+          "time_s": 1.8782754577696323,
+          "text": " tug"
+        },
+        {
+          "id": 1115,
+          "time_s": 1.886659836396575,
+          "text": "s"
+        },
+        {
+          "id": 12593,
+          "time_s": 1.8950496595352888,
+          "text": " slightly"
+        },
+        {
+          "id": 31709,
+          "time_s": 1.9034316297620535,
+          "text": " harder"
+        },
+        {
+          "id": 1408,
+          "time_s": 1.9118155390024185,
+          "text": " on"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.920199241489172,
+          "text": " the"
+        },
+        {
+          "id": 4258,
+          "time_s": 1.928596368059516,
+          "text": " side"
+        },
+        {
+          "id": 1307,
+          "time_s": 1.9369907416403294,
+          "text": " of"
+        },
+        {
+          "id": 1278,
+          "time_s": 1.9453898817300797,
+          "text": " the"
+        },
+        {
+          "id": 15248,
+          "time_s": 1.9537252709269524,
+          "text": " Earth"
+        },
+        {
+          "id": 22116,
+          "time_s": 1.9620559010654688,
+          "text": " facing"
+        },
+        {
+          "id": 1494,
+          "time_s": 1.978784592822194,
+          "text": " it"
+        },
+        {
+          "id": 1044,
+          "time_s": 1.9871778432279825,
+          "text": ","
+        },
+        {
+          "id": 1321,
+          "time_s": 1.9955205228179693,
+          "text": " and"
+        },
+        {
+          "id": 12593,
+          "time_s": 2.0038644932210445,
+          "text": " slightly"
+        },
+        {
+          "id": 4289,
+          "time_s": 2.0206121932715178,
+          "text": " less"
+        },
+        {
+          "id": 1408,
+          "time_s": 2.0289823934435844,
+          "text": " on"
+        },
+        {
+          "id": 1278,
+          "time_s": 2.037308894097805,
+          "text": " the"
+        },
+        {
+          "id": 4955,
+          "time_s": 2.045637894421816,
+          "text": " far"
+        },
+        {
+          "id": 4258,
+          "time_s": 2.0623798444867134,
+          "text": " side"
+        },
+        {
+          "id": 1046,
+          "time_s": 2.0707625970244408,
+          "text": "."
+        },
+        {
+          "id": 1531,
+          "time_s": 2.0791730377823114,
+          "text": " The"
+        },
+        {
+          "id": 6592,
+          "time_s": 2.087563516572118,
+          "text": " difference"
+        },
+        {
+          "id": 2396,
+          "time_s": 2.0959477368742228,
+          "text": " between"
+        },
+        {
+          "id": 3385,
+          "time_s": 2.1043329294770956,
+          "text": " those"
+        },
+        {
+          "id": 2295,
+          "time_s": 2.1126832868903875,
+          "text": " two"
+        },
+        {
+          "id": 47522,
+          "time_s": 2.120966386049986,
+          "text": " tug"
+        },
+        {
+          "id": 1115,
+          "time_s": 2.14598479680717,
+          "text": "s"
+        },
+        {
+          "id": 1395,
+          "time_s": 2.154377829283476,
+          "text": " is"
+        },
+        {
+          "id": 2549,
+          "time_s": 2.16275935806334,
+          "text": " what"
+        },
+        {
+          "id": 21622,
+          "time_s": 2.1711472887545824,
+          "text": " creates"
+        },
+        {
+          "id": 1278,
+          "time_s": 2.1795353684574366,
+          "text": " the"
+        },
+        {
+          "id": 70227,
+          "time_s": 2.1879163812845945,
+          "text": " tide"
+        },
+        {
+          "id": 1046,
+          "time_s": 2.196313250809908,
+          "text": "."
+        },
+        {
+          "id": 49662,
+          "time_s": 2.2048699501901865,
+          "text": " Think"
+        },
+        {
+          "id": 1307,
+          "time_s": 2.213267320767045,
+          "text": " of"
+        },
+        {
+          "id": 1494,
+          "time_s": 2.221659252420068,
+          "text": " it"
+        },
+        {
+          "id": 2479,
+          "time_s": 2.2300433199852705,
+          "text": " like"
+        },
+        {
+          "id": 2295,
+          "time_s": 2.2384548522531986,
+          "text": " two"
+        },
+        {
+          "id": 8927,
+          "time_s": 2.2716804929077625,
+          "text": " broad"
+        },
+        {
+          "id": 9833,
+          "time_s": 2.2800720520317554,
+          "text": " regions"
+        },
+        {
+          "id": 1307,
+          "time_s": 2.2884757854044437,
+          "text": " of"
+        },
+        {
+          "id": 4853,
+          "time_s": 2.2968751955777407,
+          "text": " higher"
+        },
+        {
+          "id": 4180,
+          "time_s": 2.3053773753345013,
+          "text": " water"
+        },
+        {
+          "id": 1408,
+          "time_s": 2.313715424388647,
+          "text": " on"
+        },
+        {
+          "id": 1261,
+          "time_s": 2.3304586857557297,
+          "text": " a"
+        },
+        {
+          "id": 6165,
+          "time_s": 2.36371011659503,
+          "text": " simple"
+        },
+        {
+          "id": 1044,
+          "time_s": 2.3721130564808846,
+          "text": ","
+        },
+        {
+          "id": 14905,
+          "time_s": 2.380517428740859,
+          "text": " ideal"
+        },
+        {
+          "id": 2779,
+          "time_s": 2.3889164682477713,
+          "text": "ized"
+        },
+        {
+          "id": 15248,
+          "time_s": 2.3973194565624,
+          "text": " Earth"
+        },
+        {
+          "id": 1046,
+          "time_s": 2.4057133086025715,
+          "text": "."
+        },
+        {
+          "id": 1531,
+          "time_s": 2.4141505882143974,
+          "text": " The"
+        },
+        {
+          "id": 21106,
+          "time_s": 2.422491827979684,
+          "text": " planet"
+        },
+        {
+          "id": 91432,
+          "time_s": 2.4308310002088547,
+          "text": " spins"
+        },
+        {
+          "id": 1044,
+          "time_s": 2.447564348578453,
+          "text": ","
+        },
+        {
+          "id": 1878,
+          "time_s": 2.455910950899124,
+          "text": " so"
+        },
+        {
+          "id": 1278,
+          "time_s": 2.4642375111579895,
+          "text": " the"
+        },
+        {
+          "id": 2862,
+          "time_s": 2.4808699004352093,
+          "text": " point"
+        },
+        {
+          "id": 1307,
+          "time_s": 2.497490892186761,
+          "text": " of"
+        },
+        {
+          "id": 1278,
+          "time_s": 2.530799102038145,
+          "text": " the"
+        },
+        {
+          "id": 16422,
+          "time_s": 2.539141122251749,
+          "text": " coast"
+        },
+        {
+          "id": 3226,
+          "time_s": 2.5474965646862984,
+          "text": " here"
+        },
+        {
+          "id": 57958,
+          "time_s": 2.5641553457826376,
+          "text": " rolls"
+        },
+        {
+          "id": 2645,
+          "time_s": 2.5808833055198193,
+          "text": " through"
+        },
+        {
+          "id": 1455,
+          "time_s": 2.58929137699306,
+          "text": " that"
+        },
+        {
+          "id": 5965,
+          "time_s": 2.5976497642695904,
+          "text": " pattern"
+        },
+        {
+          "id": 1044,
+          "time_s": 2.6059954166412354,
+          "text": ","
+        },
+        {
+          "id": 1321,
+          "time_s": 2.6226372569799423,
+          "text": " and"
+        },
+        {
+          "id": 1278,
+          "time_s": 2.6393377762287855,
+          "text": " the"
+        },
+        {
+          "id": 4180,
+          "time_s": 2.6476753260940313,
+          "text": " water"
+        },
+        {
+          "id": 55705,
+          "time_s": 2.664533916860819,
+          "text": " rises"
+        },
+        {
+          "id": 1321,
+          "time_s": 2.6729219760745764,
+          "text": " and"
+        },
+        {
+          "id": 24729,
+          "time_s": 2.681254278868437,
+          "text": " falls"
+        },
+        {
+          "id": 25136,
+          "time_s": 2.6895994283258915,
+          "text": " beneath"
+        },
+        {
+          "id": 1636,
+          "time_s": 2.7063357811421156,
+          "text": " you"
+        },
+        {
+          "id": 1046,
+          "time_s": 2.7146814689040184,
+          "text": "."
+        },
+        {
+          "id": 1531,
+          "time_s": 2.731405520811677,
+          "text": " The"
+        },
+        {
+          "id": 3145,
+          "time_s": 2.73979908041656,
+          "text": " real"
+        },
+        {
+          "id": 27208,
+          "time_s": 2.7482078801840544,
+          "text": " ocean"
+        },
+        {
+          "id": 1395,
+          "time_s": 2.756618892773986,
+          "text": " is"
+        },
+        {
+          "id": 11090,
+          "time_s": 2.765012940391898,
+          "text": " moving"
+        },
+        {
+          "id": 1321,
+          "time_s": 2.7733863424509764,
+          "text": " and"
+        },
+        {
+          "id": 68956,
+          "time_s": 2.781757963821292,
+          "text": " uneven"
+        },
+        {
+          "id": 1044,
+          "time_s": 2.7985144332051277,
+          "text": ","
+        },
+        {
+          "id": 1809,
+          "time_s": 2.8069165535271168,
+          "text": " but"
+        },
+        {
+          "id": 1455,
+          "time_s": 2.8153181932866573,
+          "text": " that"
+        },
+        {
+          "id": 13083,
+          "time_s": 2.823721334338188,
+          "text": " picture"
+        },
+        {
+          "id": 1395,
+          "time_s": 2.83213478513062,
+          "text": " is"
+        },
+        {
+          "id": 2081,
+          "time_s": 2.840484455227852,
+          "text": " more"
+        },
+        {
+          "id": 2224,
+          "time_s": 2.8572294767946005,
+          "text": " than"
+        },
+        {
+          "id": 6171,
+          "time_s": 2.8656447771936655,
+          "text": " enough"
+        },
+        {
+          "id": 1317,
+          "time_s": 2.874057186767459,
+          "text": " to"
+        },
+        {
+          "id": 3030,
+          "time_s": 2.8824579771608114,
+          "text": " start"
+        },
+        {
+          "id": 1454,
+          "time_s": 2.8908556289970875,
+          "text": " with"
+        },
+        {
+          "id": 1046,
+          "time_s": 2.8992641884833574,
+          "text": "."
+        },
+        {
+          "id": 37934,
+          "time_s": 2.907674416899681,
+          "text": " Everything"
+        },
+        {
+          "id": 2849,
+          "time_s": 2.9160833191126585,
+          "text": " else"
+        },
+        {
+          "id": 1395,
+          "time_s": 2.9244754388928413,
+          "text": " is"
+        },
+        {
+          "id": 2586,
+          "time_s": 2.9328877087682486,
+          "text": " just"
+        },
+        {
+          "id": 1278,
+          "time_s": 2.9412311017513275,
+          "text": " the"
+        },
+        {
+          "id": 9576,
+          "time_s": 2.9744362607598305,
+          "text": " details"
+        },
+        {
+          "id": 1636,
+          "time_s": 2.9827235713601112,
+          "text": " you"
+        },
+        {
+          "id": 1710,
+          "time_s": 3.007781993597746,
+          "text": " can"
+        },
+        {
+          "id": 12700,
+          "time_s": 3.0161895137280226,
+          "text": " enjoy"
+        },
+        {
+          "id": 2015,
+          "time_s": 3.0493629928678274,
+          "text": " up"
+        },
+        {
+          "id": 6231,
+          "time_s": 3.074332483112812,
+          "text": " close"
+        },
+        {
+          "id": 6153,
+          "time_s": 3.082684565335512,
+          "text": " rather"
+        },
+        {
+          "id": 2224,
+          "time_s": 3.0994104854762554,
+          "text": " than"
+        },
+        {
+          "id": 2685,
+          "time_s": 3.1077604349702597,
+          "text": " follow"
+        },
+        {
+          "id": 1536,
+          "time_s": 3.124512605369091,
+          "text": " by"
+        },
+        {
+          "id": 1278,
+          "time_s": 3.133003205060959,
+          "text": " the"
+        },
+        {
+          "id": 8091,
+          "time_s": 3.1414141841232777,
+          "text": " numbers"
+        },
+        {
+          "id": 1338,
+          "time_s": 3.149824056774378,
+          "text": ".\n\n"
+        },
+        {
+          "id": 26768,
+          "time_s": 3.1582331378012896,
+          "text": "Because"
+        },
+        {
+          "id": 1278,
+          "time_s": 3.166632156819105,
+          "text": " the"
+        },
+        {
+          "id": 24556,
+          "time_s": 3.175049277022481,
+          "text": " Moon"
+        },
+        {
+          "id": 30762,
+          "time_s": 3.1834581568837166,
+          "text": " keeps"
+        },
+        {
+          "id": 11090,
+          "time_s": 3.191875398159027,
+          "text": " moving"
+        },
+        {
+          "id": 3879,
+          "time_s": 3.200288839638233,
+          "text": " around"
+        },
+        {
+          "id": 15248,
+          "time_s": 3.208682708442211,
+          "text": " Earth"
+        },
+        {
+          "id": 3016,
+          "time_s": 3.2170972414314747,
+          "text": " while"
+        },
+        {
+          "id": 15248,
+          "time_s": 3.2255130279809237,
+          "text": " Earth"
+        },
+        {
+          "id": 19685,
+          "time_s": 3.233924200758338,
+          "text": " turns"
+        },
+        {
+          "id": 1044,
+          "time_s": 3.242323361337185,
+          "text": ","
+        },
+        {
+          "id": 1278,
+          "time_s": 3.2507410515099764,
+          "text": " the"
+        },
+        {
+          "id": 2879,
+          "time_s": 3.259031970053911,
+          "text": " same"
+        },
+        {
+          "id": 14104,
+          "time_s": 3.2839761525392532,
+          "text": " spot"
+        },
+        {
+          "id": 1408,
+          "time_s": 3.3007804732769728,
+          "text": " on"
+        },
+        {
+          "id": 46422,
+          "time_s": 3.3091995920985937,
+          "text": " shore"
+        },
+        {
+          "id": 21654,
+          "time_s": 3.317610612139106,
+          "text": " faces"
+        },
+        {
+          "id": 1278,
+          "time_s": 3.32602053321898,
+          "text": " the"
+        },
+        {
+          "id": 24556,
+          "time_s": 3.334439205005765,
+          "text": " Moon"
+        },
+        {
+          "id": 2790,
+          "time_s": 3.342959515750408,
+          "text": " again"
+        },
+        {
+          "id": 2342,
+          "time_s": 3.3513909354805946,
+          "text": " only"
+        },
+        {
+          "id": 2314,
+          "time_s": 3.359802385792136,
+          "text": " about"
+        },
+        {
+          "id": 3387,
+          "time_s": 3.368207797408104,
+          "text": " every"
+        },
+        {
+          "id": 28563,
+          "time_s": 3.376611117273569,
+          "text": " twelve"
+        },
+        {
+          "id": 7700,
+          "time_s": 3.385019427165389,
+          "text": " hours"
+        },
+        {
+          "id": 1321,
+          "time_s": 3.3934386875480413,
+          "text": " and"
+        }
+      ],
+      "passes": 388
+    }
+  }
+}
