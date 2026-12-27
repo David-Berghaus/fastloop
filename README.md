@@ -56,7 +56,9 @@ Set `backend="cuda"`, `"mlx"`, or `"cpu"` to choose a backend explicitly. A loca
 
 Choose a mode at load time or pass it to a generation method. CPU is a portable path for small checkpoints and testing. CUDA compiles kernels and captures graphs at first use.
 
-A llama.cpp port also exists (link pending).
+A llama.cpp port for Dory, running on CPU or CUDA with quantized GGUF weights, is in [`ports/llama.cpp/`](ports/llama.cpp/).
+
+A Lean 4 proof that parallel loop decoding emits the same tokens as sequential decoding, for greedy decoding and top-p sampling, is in [`lean/`](lean/).
 
 ## Command line
 
